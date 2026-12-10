@@ -37,7 +37,8 @@ critical exponents, checked at every step against **Onsager's exact solution**:
 * With the exact exponents, susceptibility curves for L = 8 … 96 **collapse onto a single universal
   scaling function**.
 * **Cluster algorithms beat critical slowing down.** At T<sub>c</sub> on a 64 × 64 lattice, Metropolis
-  needs about 220 sweeps per independent sample of the magnetisation, while Wolff needs about 1.6.
+  has τ<sub>int</sub> ≈ 218 sweeps for the magnetisation against ≈ 1.6 for Wolff. An effectively independent
+  sample costs 2τ<sub>int</sub>: about 440 sweeps against about 3.
 
 The equilibrium study used 7 lattice sizes × 30 temperatures × 20,000 Wolff measurements (each
 separated by about one lattice sweep of cluster flips). The dynamics study used 2–4 × 10⁵
@@ -81,7 +82,7 @@ python scripts/run_analysis.py
 
 Onsager, Phys. Rev. 65, 117 (1944) · Yang, Phys. Rev. 85, 808 (1952) · Wolff, PRL 62, 361 (1989) ·
 Ferrenberg & Swendsen, PRL 61, 2635 (1988) · Ferdinand & Fisher, Phys. Rev. 185, 832 (1969) ·
-Binder, Z. Phys. B 43, 119 (1981) · Sokal, *Monte Carlo Methods in Statistical Mechanics* (1997) ·
+Binder, Z. Phys. B 43, 119 (1981) · Sokal, *Monte Carlo Methods in Statistical Mechanics*, NATO ASI Series, 131 (1997) ·
 Flyvbjerg & Petersen, J. Chem. Phys. 91, 461 (1989) · Newman & Barkema, *Monte Carlo Methods in
 Statistical Physics* (OUP, 1999) · Nightingale & Blöte, PRL 76, 4548 (1996)
 
