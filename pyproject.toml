@@ -1,9 +1,13 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "ising"
 version = "1.0.0"
 description = "2D Ising model: Metropolis and Wolff Monte Carlo, histogram reweighting and finite-size scaling of critical exponents."
 authors = [{ name = "Abhinav Gupta" }]
-license = { text = "MIT" }
+license = "MIT"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10", "numba>=0.58", "matplotlib>=3.7"]
 
@@ -13,3 +17,6 @@ dev = ["pytest>=7"]
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
+
+[tool.setuptools]
+packages = ["ising"]
